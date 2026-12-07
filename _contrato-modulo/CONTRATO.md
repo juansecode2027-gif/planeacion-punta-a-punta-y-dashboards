@@ -1,6 +1,9 @@
 # Contrato de módulo — HIPÓTESIS
 
 > Estado: hipótesis. Se fija al terminar y revisar el módulo Evals.
+> Es la forma de referencia: se sigue lo máximo posible, y un módulo puede
+> apartarse cuando su proceso lo pida, mientras sirva para construirlo en
+> cualquier proyecto.
 
 ## 1. Forma de todo módulo
 

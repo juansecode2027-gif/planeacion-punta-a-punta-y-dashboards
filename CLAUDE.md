@@ -7,6 +7,11 @@ Albergar la **documentación estándar para construir procesos de punta a punta*
 quiera implementar uno de esos procesos. El proyecto no lo diseña desde cero: lo
 adapta. Todo cambio en este repo se juzga contra este objetivo.
 
+**"Estándar"** = la documentación sirve para construir el proceso dentro de
+cualquier proyecto. No exige que todos los módulos sean idénticos: se busca la
+mayor estandarización posible, con flexibilidad. La forma de tres niveles y los
+mismos ids es la referencia, no una condición para aceptar un módulo.
+
 ## Qué es
 
 Un **producto independiente**: una biblioteca de **módulos**, uno por proceso

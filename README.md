@@ -17,6 +17,13 @@ tiene tres partes:
 
 El proyecto **no diseña el proceso desde cero: lo adapta**.
 
+### Qué significa "estándar"
+
+Que la documentación **sirve para construir el proceso dentro de cualquier
+proyecto**. No significa que todos los módulos tengan que ser idénticos: se
+busca la **mayor estandarización posible, con flexibilidad** donde el proceso o
+el proyecto lo pidan.
+
 ## Cómo se usa en un proyecto
 
 ```
@@ -51,7 +58,8 @@ Tres fases, cada una en su carpeta:
 3. **Aplicación** (`3-aplicacion/`): el andamio vacío que se instala en el
    destino. Todavía está pendiente en todos los módulos.
 
-La teoría y el dashboard son **espejo pero documentos separados**: mismos tres
+La teoría y el dashboard son **espejo pero documentos separados**. La forma de
+referencia (la que usa Evals) es: mismos tres
 niveles (**Tipo > Familia > Indicador**), mismos ids, misma numeración
 (`tipo.familia.indicador`, por ejemplo `1.1.1`). El dashboard declara "Basado
 en: teoría vX".

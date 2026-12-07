@@ -4,6 +4,7 @@
 
 | Decisión | Motivo |
 |---|---|
+| Estándar = documentación aplicable a cualquier proyecto; máxima estandarización posible, con flexibilidad (no se exige que los módulos sean idénticos) | Aclaración de Juanse (2026-12-07) |
 | **Objetivo principal:** albergar la documentación estándar (teoría, dashboard, aplicación) para construir procesos de punta a punta en cualquier proyecto | Decisión de Juanse (2026-12-07); es el criterio para juzgar cualquier cambio |
 | Este repositorio solo centraliza información; no se mezcla con otros repos | La aplicación en proyectos se planea fuera de acá |
 | Módulos iniciales: **evals**, **rag**, **llmops** | Primeras disciplinas a centralizar |
