@@ -105,7 +105,10 @@ footer{margin-top:30px;color:var(--mut);font-size:12px;text-align:center}
 .total{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 22px}
 .ptxt{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);margin-bottom:6px}.ptxt b{color:var(--ink)}
 
-</style></head><body><div class="wrap">
+</style><meta name="author" content="Juan Secode 2027">
+<!-- Autoría: Juan Secode 2027 -->
+<style>#marca-autor{position:fixed;left:14px;bottom:12px;z-index:2147483000;font:600 12px/1 system-ui,sans-serif;letter-spacing:.04em;color:#1f2328;opacity:.45;background:rgba(255,255,255,.55);padding:5px 10px;border-radius:99px;pointer-events:none;user-select:none}@media print{#marca-autor{opacity:.6}}</style>
+</head><body><div class="wrap">
 <header id="inicio"><span class="badge">v1.4</span><span class="badge l">6 de diciembre de 2026</span>
 <h1>Dashboard de indicadores Evals</h1>
 <p class="meta"><b>Autor:</b> Juanse · <b>Fecha:</b> 6 de diciembre de 2026 · <b>Versión:</b> v1.4 · <b>Basado en:</b> guía de criterios Evals v1.8</p>
@@ -182,4 +185,5 @@ document.addEventListener('click',e=>{const b=e.target.closest('.chk');if(b){st[
 const rb=document.getElementById('greset');let rt;rb.onclick=()=>{if(rb.dataset.s){st={};save();render0();render1();rb.textContent='Reiniciar todo';delete rb.dataset.s;clearTimeout(rt)}else{rb.dataset.s=1;rb.textContent='¿Seguro? Toca otra vez';rt=setTimeout(()=>{rb.textContent='Reiniciar todo';delete rb.dataset.s},4000)}};
 render1();
 }
-</script></body></html>
+</script><div id="marca-autor" aria-hidden="true">© Juan Secode 2027</div>
+</body></html>

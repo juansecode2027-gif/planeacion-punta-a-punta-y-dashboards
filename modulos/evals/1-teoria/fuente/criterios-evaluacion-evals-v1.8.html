@@ -75,6 +75,9 @@ article h3 .num{display:inline-block;color:var(--acc);font-size:13px;font-weight
 #volver:hover{background:var(--acc)}
 footer{margin-top:48px;color:var(--mut);font-size:14px;text-align:center}
 </style>
+<meta name="author" content="Juan Secode 2027">
+<!-- Autoría: Juan Secode 2027 -->
+<style>#marca-autor{position:fixed;left:14px;bottom:12px;z-index:2147483000;font:600 12px/1 system-ui,sans-serif;letter-spacing:.04em;color:#1f2328;opacity:.45;background:rgba(255,255,255,.55);padding:5px 10px;border-radius:99px;pointer-events:none;user-select:none}@media print{#marca-autor{opacity:.6}}</style>
 </head>
 <body>
 <div class="wrap">
@@ -815,5 +818,6 @@ main.insertAdjacentHTML('beforeend',fin());
 tocH+=`<li class="gen"><span class="gt">Guías generales</span><ul class="fam"><li><a href="#prompt"><span class="fnum">★</span>Prompt engineering para cada agente</a><ul class="ind"><li><a href="#prompt"><span class="toc-star">★</span> Indicador principal de calidad del prompt</a></li></ul></li><li><a href="#entrenar"><span class="fnum">★</span>Entrenar los criterios arrojados en los Evals</a><ul class="ind">${TIPOS.map((tp,ti)=>`<li><a href="#entrenar-${tp.f[0].c[0].id}">Tipo ${ti+1} · ${tp.t}</a></li>`).join('')}</ul></li></ul></li>`;
 toc.innerHTML=tocH;
 </script>
+<div id="marca-autor" aria-hidden="true">© Juan Secode 2027</div>
 </body>
 </html>
