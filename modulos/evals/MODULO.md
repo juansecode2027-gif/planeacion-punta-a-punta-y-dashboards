@@ -74,4 +74,3 @@ La plantilla vacía vive en `3-aplicacion/plantillas/` (pendiente de llenar).
 | `1-teoria/` | HTML v1.8 en `fuente/` (parte del catálogo, con ejemplo de CRM); núcleo en JSON |
 | `2-dashboard/` | HTML v1.4 en `fuente/` (parte del catálogo); contrato de datos y vista pendientes |
 | `3-aplicacion/plantillas/` | Pendiente |
-| `orquestacion/`, `checklist/`, `ejemplos/`, `retro/` | Vacías a propósito, por llenar |

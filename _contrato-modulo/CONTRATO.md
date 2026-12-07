@@ -14,11 +14,8 @@ modulos/<m>/
 ├── 3-aplicacion/
 │   ├── plantillas/             Andamio vacío que se instala en el destino
 │   └── aplicado.plantilla.md   Estructura vacía de "En tu proyecto" por indicador
-├── orquestacion/               Instrucciones genéricas para el aplicador
-├── checklist/                  Por fase; incluye la comprobación del espejo
-├── perfil.plantilla.md         Perfil del proyecto destino (decide qué se adapta)
-├── ejemplos/                   NO viaja
-└── retro/                      Lo que vuelve de las aplicaciones y generaliza
+├── CATALOGO.md                 Generado desde la teoría
+└── perfil.plantilla.md         Perfil del proyecto destino (decide qué se adapta)
 ```
 
 ### Tres niveles en espejo
@@ -33,7 +30,11 @@ los niveles puede cambiar por módulo; la forma de tres niveles no. Numeración
 |---|---|---|
 | Núcleo | Sí | Nombre, intro, técnico, simple, cuándo, por qué, metas, qué haría un AI engineer, cómo mejorar, qué mirar, dónde se guarda |
 | Aplicado | Vacío | Dónde aplica, importancia /10, prompt en 6 partes, variables a priorizar — lo llena el aplicador |
-| Ejemplo | No | Casos puntuales → `ejemplos/` |
+| Ejemplo | No | Casos puntuales, solo en los documentos de `fuente/` |
+
+No se crean carpetas por adelantado. El checklist, cuando exista, es un archivo
+`CHECKLIST.md` en el módulo. La orquestación se planea desde el repo de quien
+aplica, no acá.
 
 ## 2. Contrato de aplicación (para cualquier aplicador)
 
@@ -47,6 +48,6 @@ los niveles puede cambiar por módulo; la forma de tres niveles no. Numeración
 5. **Intervención directa sobre el proyecto, con aprobación humana.** Nada entra a
    la versión principal sin aprobación.
 6. **Ciclo de calidad:** construye o mejora → el humano revisa con `CHECKLIST.md`
-   → corrige → repite hasta pasar. Lo que generaliza vuelve al módulo (`retro/`).
+   → corrige → repite hasta pasar. Lo que generaliza vuelve al módulo.
 7. **No se borra nada sin aprobación.** En modo mejorar, antes de mover algo se
    lista quién lo referencia.

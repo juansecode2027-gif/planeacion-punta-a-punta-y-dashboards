@@ -61,12 +61,12 @@ en: teoría vX".
 |---|---|
 | **Núcleo**: nombre, qué es, técnico, simple, cuándo, por qué, metas, qué hacer con el resultado, cómo mejorar, qué mirar, dónde se guarda | Sí |
 | **Aplicado**: dónde aplica, importancia sobre 10, prompt en 6 partes, variables a priorizar | Solo la estructura, vacía |
-| **Ejemplos** puntuales (`ejemplos/`) | No |
+| **Ejemplos** puntuales (en los HTML de `fuente/`) | No |
 
 ## Reglas
 
 - **Regla de oro:** el núcleo de un módulo no nombra a ningún proyecto, empresa ni cliente.
-- **Regla de ejemplos:** viven en `modulos/<m>/ejemplos/` y no viajan.
+- **Regla de ejemplos:** son ilustración y no viajan.
 - **Regla de entrega:** a un aplicador solo llega lo congelado en `entregas/<modulo>-vN/`; `modulos/` es trabajo en curso.
 - **Datos de clientes nunca entran acá.**
 - Los archivos HTML de `fuente/` son los documentos originales completos de cada módulo y forman parte del catálogo: incluyen un ejemplo de CRM de ventas a modo ilustrativo. Son referencia y no se instalan en el destino.
@@ -77,7 +77,7 @@ en: teoría vX".
 _contrato-modulo/   Forma de todo módulo y contrato de aplicación (hipótesis)
 modulos/<m>/        Un módulo por disciplina (trabajo en curso)
 entregas/           Paquetes congelados por versión (evals-v1, …)
-scripts/            Código determinístico (generar_catalogo.py)
+scripts/            Código determinístico (generar_catalogo.py, marcar_autoria.py)
 DECISIONES.md       Qué se aceptó, aplazó y rechazó, con su motivo
 NOTAS.md            Estado actual
 ```

@@ -27,14 +27,14 @@ Teoría y dashboard son **espejo pero documentos separados**: mismos tres nivele
 
 - **Regla de oro:** el núcleo de un módulo no nombra a ningún proyecto, empresa ni
   cliente. Ningún proyecto concreto es especial.
-- **Regla de ejemplos:** los ejemplos puntuales viven en `modulos/<m>/ejemplos/`
-  y **no viajan** al destino.
+- **Regla de ejemplos:** los ejemplos puntuales son solo ilustración (van en los
+  documentos de `fuente/`) y **no viajan** al destino.
 - **Regla de entrega:** a un aplicador solo llega lo congelado en
   `entregas/<modulo>-vN/`. Lo que está en `modulos/` es trabajo en curso.
 - **Este repositorio no se mezcla con otros.** Acá solo se centraliza la
   información de los módulos; cómo y dónde se aplica se planea fuera de acá.
 - **Datos de clientes nunca entran acá.** Lo aprendido en una aplicación vuelve
-  al módulo (vía `retro/`) solo si le sirve a otro proyecto.
+  al módulo solo si le sirve a otro proyecto.
 - Juanse entrega cada documentación ya organizada con el molde de tres niveles.
   El taller la generaliza: separa núcleo, parte aplicada (viaja vacía) y ejemplos.
 
@@ -46,8 +46,8 @@ modulos/<m>/        Un módulo por disciplina (trabajo en curso)
 entregas/           Paquetes congelados por versión (evals-v1, …)
 ```
 
-`agentes-sdk/` y las carpetas de `.claude/` existen vacías a propósito; `scripts/` solo tiene `generar_catalogo.py` (determinístico, sin Claude):
-nada se automatiza sin pasar por `DECISIONES.md`.
+`agentes-sdk/` y las carpetas de `.claude/` existen vacías a propósito; `scripts/` solo tiene código determinístico
+(`generar_catalogo.py` y `marcar_autoria.py`, sin Claude). Nada se automatiza sin pasar por `DECISIONES.md`.
 
 ## Memoria mínima
 

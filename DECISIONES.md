@@ -14,6 +14,7 @@
 | Objetivo del catálogo: el proyecto solo adapta; construye una oficina de IA con orquestación de agentes, desde el repo del aplicador | Deja claro para qué existe la información y dónde termina este repo |
 | Los dos HTML (teoría y dashboard) forman parte del catálogo, con su ejemplo de CRM | Decisión de Juanse: sirven de referencia completa; no se instalan en el destino |
 | Marca de autoría INVISIBLE "Juan Secode 2027" en los HTML, aplicada con `scripts/marcar_autoria.py` (caracteres de ancho cero + meta author + comentario) | Decisión de Juanse: autoría sin marca visible. Determinístico, idempotente; verificable con `--verificar`. Todo HTML nuevo en `fuente/` se marca con el mismo script |
+| Cada módulo tiene solo sus tres fases; fuera `orquestacion/`, `ejemplos/`, `checklist/`, `retro/` | Estaban vacías y metían ruido al catálogo; la orquestación se planea desde el aplicador |
 | `scripts/generar_catalogo.py` genera `CATALOGO.md` desde `indicadores.json` | Determinístico (no llama a Claude); evita que el catálogo se desincronice de la teoría |
 
 ## Aplazadas
