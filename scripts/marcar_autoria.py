@@ -47,7 +47,11 @@ def marcar(s):
     # título
     s = re.sub(r"(<title>)(.*?)(</title>)", lambda m: m.group(1) + m.group(2) + marca + m.group(3), s, count=1, flags=re.S)
     # meta + comentario (no visibles al abrir la página)
-    s = s.replace("</head>", f'<meta name="author" content="{AUTOR}">\n<!-- Autoría: {AUTOR} -->\n</head>', 1)
+    meta = f'<meta name="author" content="{AUTOR}">\n<!-- Autoría: {AUTOR} -->\n'
+    if "</head>" in s:
+        s = s.replace("</head>", meta + "</head>", 1)
+    else:  # HTML sin <head> explícito: van justo antes del título
+        s = s.replace("<title>", meta + "<title>", 1)
     # textos del cuerpo, fuera de scripts y estilos
     partes = BLOQUES.split(s)
     candidatos = [(i, m) for i, p in enumerate(partes) if i % 2 == 0

@@ -36,7 +36,7 @@ Catálogo (este repo)  →  Adaptación al proyecto  →  Construcción
 | Módulo | Estado | Ficha | Catálogo de indicadores |
 |---|---|---|---|
 | **Evals** | Con contenido: teoría v1.8 y dashboard v1.4, ambos en HTML | [MODULO.md](modulos/evals/MODULO.md) | [CATALOGO.md](modulos/evals/CATALOGO.md) — 5 tipos, 15 familias, 39 indicadores |
-| RAG | Andamio vacío | [modulos/rag/](modulos/rag/) | — |
+| **RAG** | Con contenido: teoría v1.4 y dashboard v2.1, ambos en HTML | [MODULO.md](modulos/rag/MODULO.md) | Pendiente |
 | LLMOps | Andamio vacío | [modulos/llmops/](modulos/llmops/) | — |
 
 ## Cómo está pensado cada módulo
