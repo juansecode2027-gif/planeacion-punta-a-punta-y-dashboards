@@ -165,6 +165,8 @@ a.dch:hover{border-color:var(--tc)}
  tr.fam{display:block}tr.fam td{display:block}.done{width:40px;height:40px}
  .tmap tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
  .tmap td{border:0;padding:0}.tmap td.tw,.tmap td.tc2{grid-column:1/-1}}
+.mk{display:inline-block;border-radius:99px;padding:1px 9px;font-size:11px;font-weight:700;white-space:nowrap}.mk.i{color:#0b6b4f;background:#dcf2ea}.mk.s{color:#7a4f00;background:#fbeecb}.mk.p{color:#43505f;background:#e8ecf1}
+.mkl{margin-top:5px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-weight:500}.mkl small{font-size:11px;opacity:.7}
 </style>
 
 <section class="band top" id="inicio">
@@ -173,7 +175,7 @@ a.dch:hover{border-color:var(--tc)}
    <div>
     <h1>Dashboard RAG</h1>
     <p class="sub">Plantilla maestra con todos los indicadores para construir un sistema RAG en producción, en orden de construcción y clasificados por el tipo de RAG al que pertenecen.</p>
-    <div class="meta"><span>Versión 2.1 · Plantilla maestra</span><span>3 de diciembre de 2026</span><span>Autor: Juanse</span><span>Coautor: Claude</span></div>
+    <div class="meta"><span>Versión 2.2 · Plantilla maestra</span><span>7 de diciembre de 2026</span><span>Autor: Juanse</span><span>Coautor: Claude</span></div>
    </div>
    <div class="kpis" id="kpis"></div>
   </div>
@@ -243,7 +245,7 @@ a.dch:hover{border-color:var(--tc)}
   <div class="legend" id="tagLegend" style="margin:0 0 16px"></div>
   <div class="scroll">
    <table class="main">
-    <thead><tr><th>Paso · Ref</th><th>Indicador</th><th>Pertenece a</th><th>Meta / cómo se mide</th><th>Criticidad</th><th>¿Se hizo?</th><th>¿Tiene revisión humana?</th></tr></thead>
+    <thead><tr><th>Paso · Ref</th><th>Ítem y marca</th><th>Pertenece a</th><th>Meta / cómo se mide</th><th>Criticidad</th><th>¿Se hizo?</th><th>¿Tiene revisión humana?</th></tr></thead>
     <tbody id="rows"></tbody>
    </table>
   </div>
@@ -255,13 +257,14 @@ a.dch:hover{border-color:var(--tc)}
 <section class="band" style="background:var(--soft)" id="prompt">
  <div class="wrap">
   <h2>Prompt de creación y alteraciones</h2>
-  <p class="lead">Así se construyó este dashboard: un prompt inicial y cuatro alteraciones, en orden cronológico. Cada versión corresponde a un paso.</p>
+  <p class="lead">Así se construyó este dashboard: un prompt inicial y cinco alteraciones, en orden cronológico. Cada versión corresponde a un paso.</p>
   <div class="hist">
    <div class="hs" style="--hc:#00463c"><b>v1.0</b><span>Prompt inicial</span><small>29/11/2026 · 11:00</small></div>
    <div class="hs" style="--hc:#2563eb"><b>v1.1</b><span>Alteración 1: índice y botón</span><small>29/11/2026 · 11:16</small></div>
    <div class="hs" style="--hc:#db2777"><b>v1.2</b><span>Alteración 2: historial de prompts</span><small>29/11/2026 · 11:49</small></div>
    <div class="hs" style="--hc:#7c3aed"><b>v2.0</b><span>Alteración 3: plantilla maestra⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</span><small>02/12/2026 · 07:37</small></div>
    <div class="hs" style="--hc:#b45309"><b>v2.1</b><span>Alteración 4: pestañas por tipo</span><small>03/12/2026 · 17:50</small></div>
+   <div class="hs" style="--hc:#0b6b4f"><b>v2.2</b><span>Alteración 5: práctica o indicador</span><small>07/12/2026 · 11:45</small></div>
   </div>
   <h3 class="ph" style="--hc:#00463c"><span class="vt">v1.0</span> Prompt inicial</h3>
   <p class="prompt" style="--hc:#00463c">Vas a crear un Dashboard de punta a punta donde vamos a agrupar por familias y si esa familia pertenece a algo muy importante se clasifica así también.
@@ -284,8 +287,8 @@ Pon el prompt de creación en el artefacto y el autor y coautor.</p>
   <h3 class="ph" style="--hc:#2563eb"><span class="vt">v1.1</span> Alteración 1: índice y botón de regreso</h3>
   <p class="prompt" style="--hc:#2563eb">Crea un índice en la parte inicial. Ese índice me lleva con un clic a donde yo quiera ir, desde familia hasta algún grupo de indicadores importantes.
 
-Un botón que en cualquier página me lleve al índice inicial.</p>
-  <h3 class="ph" style="--hc:#db2777"><span class="vt">v1.2</span> Alteración 2: agregar las alteraciones al prompt⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</h3>
+Un botón que en cualquier página me lleve al índice inicial.⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</p>
+  <h3 class="ph" style="--hc:#db2777"><span class="vt">v1.2</span> Alteración 2: agregar las alteraciones al prompt</h3>
   <p class="prompt" style="--hc:#db2777">Vas a agregarle también las últimas dos alteraciones.
 
 Aclaración: me refiero a las últimas dos iteraciones con las que creamos el Dashboard, es decir, hubo un primer prompt y después dos alteraciones más.</p>
@@ -303,7 +306,11 @@ Reglas del filtro: “Todo lo que necesita” muestra el núcleo común, los pro
 Cambio a pestañas: “Es más fácil que le demos clic a una pestaña y que esa pestaña tenga toda la información de ese tipo. Por ejemplo, si le damos clic a la pestaña RAG agéntico, no es que nos baje a donde está la información, sino que sea una pestaña solamente con esa información adentro de los indicadores, para evitar confusiones.”
 
 Ampliación: agregar los indicadores importantes que faltaban, cada uno en su lugar, también en la teoría (RAG). Se sumaron 9, solo los que si faltan hacen fallar el sistema o crean un riesgo real: 6d, 7c, 8a, 13c, 23c, 26c, 27a, 27b y 41a.</p>
-  <div class="credits"><div><small>Autor</small><b>Juanse</b></div><div><small>Coautor</small><b>Claude</b></div><div><small>Versión</small><b>2.1 · 03/12/2026</b></div></div>
+  <h3 class="ph" style="--hc:#0b6b4f"><span class="vt">v2.2</span> Alteración 5: marcar práctica o indicador y enlazar con la teoría</h3>
+  <p class="prompt" style="--hc:#0b6b4f">“Bastaría con marcar cada fila como práctica o indicador, y que la teoría use los mismos códigos.” Aplicarlo a la documentación, con versión y fecha de hoy.
+
+Criterio: indicador es un resultado que se mide una y otra vez; práctica es algo que se deja hecho. Cada fila muestra la sección de la teoría que la explica.</p>
+  <div class="credits"><div><small>Autor</small><b>Juanse</b></div><div><small>Coautor</small><b>Claude</b></div><div><small>Versión</small><b>2.2 · 07/12/2026</b></div></div>
  </div>
 </section>
 
@@ -429,6 +436,11 @@ const R=[
 const IND=R.map(r=>({f:r[0],n:r[1],id:"n"+r[1],t:r[2],tags:r[3].split(" "),g:r[4],cr:r[5],nw:/[a-z]$/.test(r[1])}));
 const CR={c:"Crítica",a:"Alta",m:"Media"};
 const NEW21=new Set(["6d","7c","8a","13c","23c","26c","27a","27b","41a"]);
+const M_IND=new Set("9 10 10b 13b 13c 15 16 17 18 20 23 28 30 30a 31 32 32a 32b 32c 32d 32e 33 37 40 42".split(" "));
+const M_SIN=new Set("10a 15a 19 30b 30c 30d 31a 38 38a 38b 38c".split(" "));
+const SEC={"9":"7.2","10":"7.2","11":"7.3","12":"7.3","13":"7.4","14":"7.4","16":"7.4","17":"8.1","19":"8.3","20":"8.2","22":"3.2","23":"8.4","24":"8.4","25":"4.7","35":"5","42":"2.5","8a":"3.2","6a":"3.3","34a":"3.3","43a":"3.3","6b":"4.1","6d":"4.1","19b":"4.1","23b":"4.1","23c":"4.1","26a":"4.1","26b":"4.1","26c":"4.1","32a":"4.1","32b":"4.1","38a":"4.1","39a":"4.1","6c":"4.2","13b":"4.2","13c":"4.2","15a":"4.2","17b":"4.2","30b":"4.2","3a":"4.3","7a":"4.3","7b":"4.3","7c":"4.3","17a":"4.3","17d":"4.3","30a":"4.3","30d":"4.3","41a":"4.3","20a":"4.4","32d":"4.4","23a":"4.5","31a":"4.5","38c":"4.5","19a":"4.6","32c":"4.6","38b":"4.6","25a":"4.7","25b":"4.7","27b":"4.7","32e":"4.7","10a":"4.8","10b":"4.8","13a":"4.8","17c":"4.8","27a":"4.8","30c":"4.8"};
+const marca=n=>M_IND.has(n)?["i","Indicador"]:M_SIN.has(n)?["s","Indicador sin meta"]:["p","Práctica"];
+const mkl=n=>{const [k,l]=marca(n);return `<div class="mkl"><span class="mk ${k}">${l}</span><small>${SEC[n]?"Teoría § "+SEC[n]:"Teoría pendiente"}</small></div>`};
 const S={};
 const st=id=>S[id]||{d:false,r:false,f:""};
 const $=id=>document.getElementById(id);
@@ -439,10 +451,14 @@ const own=k=>IND.filter(i=>i.tags.includes(k));
 const famOf=k=>FAM.find(f=>f.k===k);
 // KPIs
 const nNew=IND.filter(i=>i.nw).length,nCore=IND.filter(i=>i.tags.includes("T")).length;
-$("kpis").innerHTML=`<div class="kpi"><b>${IND.length}</b><small>Indicadores en total</small></div>
+$("kpis").innerHTML=`<div class="kpi"><b>${IND.length}</b><small>Filas en total</small></div>
 <div class="kpi"><b>${nCore}</b><small>Núcleo común (Todos)</small></div>
 <div class="kpi"><b>${IND.length-nNew}</b><small>Originales · ${nNew} nuevos con letra</small></div>
-<div class="kpi"><b>${TYPES.length}</b><small>Tipos de RAG clasificados</small></div>`;
+<div class="kpi"><b>${TYPES.length}</b><small>Tipos de RAG clasificados</small></div>
+<div class="kpi"><b>${IND.filter(i=>marca(i.n)[0]==="i").length}</b><small>Indicadores con meta</small></div>
+<div class="kpi"><b>${IND.filter(i=>marca(i.n)[0]==="s").length}</b><small>Indicadores sin meta</small></div>
+<div class="kpi"><b>${IND.filter(i=>marca(i.n)[0]==="p").length}</b><small>Prácticas</small></div>
+<div class="kpi"><b>2.2</b><small>Basado en: teoría v1.5</small></div>`;
 // Filtro
 let SEL=new Set();const MIXSEL=new Set();let MODE="need",TAB="GEN";
 const baseDoc=()=>SEL.has("DOC")||SEL.has("GRA")||SEL.has("MUL")||!SEL.has("SQL");
@@ -515,7 +531,7 @@ function rows(){
   its.forEach(i=>{const v=st(i.id);p++;const mk=SEL.size?i.tags.find(t=>SEL.has(t)):null;
    let g=i.g;if(typeof g!=="string"){let e=Object.entries(g);if(SEL.size){const m=e.filter(([k])=>A.has(k));if(m.length)e=m;}g=e.map(([k,t])=>`<div>${tag(k)} ${t}</div>`).join("");}
    const tags=i.tags.map(t=>SEL.size&&!A.has(t)?`<span class="dim">${tag(t)}</span>`:tag(t)).join("");
-   h+=`<tr class="item ${i.nw?"nw":""} ${mk?"mine":""}" id="row-${i.id}" style="--c:${f.c}${mk?`;--tc:${TAG[mk].c}`:""}"><td class="c1"><span class="paso">${p}</span><span class="ref">#${i.n}</span></td><td class="ind">${i.t}${mk?` <span class="mtag">Propio de ${TAG[mk].n}</span>`:""}${NEW21.has(i.n)?` <span class="n21">Nuevo v2.1</span>`:""}</td><td class="ct">${tags}</td><td class="cg goal">${g}</td><td class="cc"><span class="crit ${i.cr}">${CR[i.cr]}</span></td>
+   h+=`<tr class="item ${i.nw?"nw":""} ${mk?"mine":""}" id="row-${i.id}" style="--c:${f.c}${mk?`;--tc:${TAG[mk].c}`:""}"><td class="c1"><span class="paso">${p}</span><span class="ref">#${i.n}</span></td><td class="ind">${i.t}${mk?` <span class="mtag">Propio de ${TAG[mk].n}</span>`:""}${NEW21.has(i.n)?` <span class="n21">Nuevo v2.1</span>`:""}${mkl(i.n)}</td><td class="ct">${tags}</td><td class="cg goal">${g}</td><td class="cc"><span class="crit ${i.cr}">${CR[i.cr]}</span></td>
    <td class="cd" data-l="¿Se hizo?"><button class="done ${v.d?"y":""}" data-a="done" data-id="${i.id}" aria-label="${v.d?"Hecho":"Pendiente"}: ${i.t}">${v.d?"✓":"✗"}</button></td>
    <td class="cr" data-l="Revisión humana"><div class="rev"><button class="yn ${v.r?"y":""}" data-a="rev" data-id="${i.id}">${v.r?"Sí":"No"}</button>${v.r?`<input type="date" id="f-${i.id}" data-id="${i.id}" aria-label="Fecha de revisión">`:""}</div></td></tr>`;});
  });

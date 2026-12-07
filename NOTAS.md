@@ -13,8 +13,10 @@
     decisión de Juanse) y no se instalan en el destino. 
 - Repo como catálogo: `README.md` (raíz), `modulos/evals/MODULO.md` y
   `modulos/evals/CATALOGO.md` (generado con `scripts/generar_catalogo.py`).
-- **RAG** (2026-12-07): teoría v1.4 y dashboard v2.1 en `modulos/rag/*/fuente/`;
-  falta `indicadores.json` y catálogo. `llmops` sigue vacío.
+- **RAG** (2026-12-07): teoría v1.5 y dashboard v2.2 en `modulos/rag/*/fuente/`,
+  con cada fila marcada práctica / indicador y mismos códigos. Pendiente: 27
+  filas sin sección en la teoría, 11 indicadores sin meta, `indicadores.json` y
+  catálogo. `llmops` sigue vacío.
 - **Siguiente:** dashboard de Evals (hecho / no hecho, contrato de datos,
   "Basado en: teoría v1.8") y vista; plantillas de `3-aplicacion/`; checklist;
   revisión de Juanse; congelar `entregas/evals-v1`.
