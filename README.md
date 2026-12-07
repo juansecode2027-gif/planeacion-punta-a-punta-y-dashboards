@@ -56,7 +56,7 @@ Tres fases, cada una en su carpeta:
    buenas prácticas (hecho / no hecho); más adelante, indicadores con su valor
    medido contra la meta.
 3. **Aplicación** (`3-aplicacion/`): el andamio vacío que se instala en el
-   destino. Todavía está pendiente en todos los módulos.
+   destino. Aplazada por ahora: la prioridad es teoría y dashboard.
 
 La teoría y el dashboard son **espejo pero documentos separados**. La forma de
 referencia (la que usa Evals) es: mismos tres

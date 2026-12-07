@@ -17,6 +17,6 @@
   con cada fila marcada práctica / indicador y mismos códigos. Pendiente: 27
   filas sin sección en la teoría, 11 indicadores sin meta, `indicadores.json` y
   catálogo. `llmops` sigue vacío.
-- **Siguiente:** dashboard de Evals (hecho / no hecho, contrato de datos,
-  "Basado en: teoría v1.8") y vista; plantillas de `3-aplicacion/`; checklist;
-  revisión de Juanse; congelar `entregas/evals-v1`.
+- **Siguiente (foco: teoría y dashboard; aplicación aplazada):** Evals,
+  generalizar el dashboard v1.4 contra la teoría v1.8; RAG, completar las 27
+  filas sin sección y las 11 metas; LLMOps, cargar sus documentos.

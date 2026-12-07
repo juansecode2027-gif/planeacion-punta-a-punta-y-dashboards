@@ -24,6 +24,7 @@
 
 | Candidato | Origen | Condición de activación |
 |---|---|---|
+| Parte de **aplicación** (`3-aplicacion/`) de todos los módulos | Prioridad actual: teoría y dashboard (Juanse, 2026-12-07) | Cuando Juanse lo pida |
 | Comprobación automática del espejo teoría ↔ dashboard (mismos ids) | Verificación de cada módulo | Cuando haya dos módulos con contenido o la revisión manual falle una vez |
 
 ## Rechazadas
