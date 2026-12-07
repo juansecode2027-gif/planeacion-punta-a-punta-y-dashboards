@@ -3,6 +3,14 @@
 ## Estado (se reescribe, no se acumula)
 
 - **2026-12-06** — Repositorio solo de información. Andamio de carpetas creado
-  para los módulos `evals`, `rag` y `llmops`, todos vacíos.
-- **Siguiente:** cargar la información de cada módulo (teoría y dashboard) a
-  medida que Juanse la pase organizada.
+  para `evals`, `rag` y `llmops`. **Evals** ya tiene sus dos artefactos:
+  - Teoría v1.8: `modulos/evals/1-teoria/fuente/criterios-evaluacion-evals-v1.8.html`
+    (original, con ejemplos) y `modulos/evals/1-teoria/indicadores.json`
+    (generalizado: núcleo + andamio de rutas).
+  - Dashboard v1.4: `modulos/evals/2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html`
+    (original, sin generalizar).
+  - Los archivos de `fuente/` son originales: contienen ejemplos del CRM y no
+    viajan al destino. `rag` y `llmops` siguen vacíos.
+- **Siguiente:** dashboard de Evals (hecho / no hecho, contrato de datos,
+  "Basado en: teoría v1.8") y vista; plantillas de `3-aplicacion/`; checklist;
+  revisión de Juanse; congelar `entregas/evals-v1`.
