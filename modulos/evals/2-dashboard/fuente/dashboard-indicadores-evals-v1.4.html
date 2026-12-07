@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dashboard de indicadores Evals</title>
+<title>Dashboard de indicadores Evals⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</title>
 <style>
 :root{--bg:#f4f4f1;--card:#fff;--ink:#1f2328;--mut:#5b636b;--line:#e2e0d8;--ok:#1e9e54;--no:#d64545;--gold:#d4a017}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:14px}
@@ -107,24 +107,23 @@ footer{margin-top:30px;color:var(--mut);font-size:12px;text-align:center}
 
 </style><meta name="author" content="Juan Secode 2027">
 <!-- Autoría: Juan Secode 2027 -->
-<style>#marca-autor{position:fixed;left:14px;bottom:12px;z-index:2147483000;font:600 12px/1 system-ui,sans-serif;letter-spacing:.04em;color:#1f2328;opacity:.45;background:rgba(255,255,255,.55);padding:5px 10px;border-radius:99px;pointer-events:none;user-select:none}@media print{#marca-autor{opacity:.6}}</style>
 </head><body><div class="wrap">
 <header id="inicio"><span class="badge">v1.4</span><span class="badge l">6 de diciembre de 2026</span>
 <h1>Dashboard de indicadores Evals</h1>
-<p class="meta"><b>Autor:</b> Juanse · <b>Fecha:</b> 6 de diciembre de 2026 · <b>Versión:</b> v1.4 · <b>Basado en:</b> guía de criterios Evals v1.8</p>
+<p class="meta"><b>Autor:</b> Juanse · <b>Fecha:</b> 6 de diciembre de 2026 · <b>Versión:</b> v1.4 · <b>Basado en:</b> guía de criterios Evals v1.8⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</p>
 <div class="intro"><h2>¿Qué son los evals y por qué importan?</h2>
 <p style="margin:0 0 8px">Un <b>eval</b> es una prueba repetible para una IA: le das casos de ejemplo, comparas lo que responde con lo que esperabas y obtienes un número. Así sabes con datos, y no por intuición, si funciona.</p>
-<ul><li><b>La IA no responde siempre igual.</b> Por eso una sola prueba no basta: el eval mide con números qué tan seguido cumple.</li>
+<ul><li><b>La IA no responde siempre igual.⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</b> Por eso una sola prueba no basta: el eval mide con números qué tan seguido cumple.</li>
 <li><b>Comparar con justicia.</b> Sirve para elegir entre dos prompts o dos modelos usando los mismos casos.</li>
-<li><b>No dañar lo que ya funciona.</b> Cada cambio se prueba de nuevo, y se nota si algo que andaba bien empeoró.</li></ul>
+<li><b>No dañar lo que ya funciona.⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</b> Cada cambio se prueba de nuevo, y se nota si algo que andaba bien empeoró.</li></ul>
 <p style="margin:8px 0 0;color:var(--mut)">Abajo están los 39 indicadores que se pueden medir, ordenados en tipo de eval &gt; familia &gt; indicador. Marca cada uno cuando ya lo hayas hecho.</p></div>
 <div class="tabs" id="tabs"></div></header>
 <main id="gmain"><div class="panel on" id="p-list" style="--c:#444"><div class="total"><div class="ptxt"><span>Avance total</span><b id="tot"></b></div><div class="pbar"><span id="totbar"></span></div><button class="reset" id="reset">Reiniciar todo</button></div>
 <nav id="indice"><h2>Índice</h2><div id="toc"></div></nav><main id="main"></main></div></main>
-<section class="vlog" id="versiones"><h2>Versiones del Dashboard Evals</h2><table><tr><th>Versión</th><th>Fecha</th><th>Qué trae</th></tr>
+<section class="vlog" id="versiones"><h2>Versiones del Dashboard Evals⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</h2><table><tr><th>Versión</th><th>Fecha</th><th>Qué trae</th></tr>
 <tr><td>v1.0 (original)</td><td>6 dic 2026</td><td>Dashboard con índice y la lista completa de 39 indicadores, con checklist y progreso.</td></tr>
 <tr><td>v1.1 (borrador)</td><td>6 dic 2026</td><td>Borrador con una pestaña por tipo y cuadrícula por familias.</td></tr>
-<tr><td>v1.2</td><td>6 dic 2026</td><td>Integra las pestañas a la v1.0, y agrega introducción, autor y este registro de versiones.</td></tr><tr><td>v1.3</td><td>6 dic 2026</td><td>Se quita el bloque "¿Qué vas a encontrar aquí?"; quedan autor, fecha y versión.</td></tr><tr class="cur"><td>v1.4 (actual)</td><td>6 dic 2026</td><td>Se agrega una introducción corta sobre qué son los evals y por qué importan.</td></tr></table></section>
+<tr><td>v1.2</td><td>6 dic 2026</td><td>Integra las pestañas a la v1.0, y agrega introducción, autor y este registro de versiones.⁠​‌​​‌​‌​​‌‌‌​‌​‌​‌‌​​​​‌​‌‌​‌‌‌​​​‌​​​​​​‌​‌​​‌‌​‌‌​​‌​‌​‌‌​​​‌‌​‌‌​‌‌‌‌​‌‌​​‌​​​‌‌​​‌​‌​​‌​​​​​​​‌‌​​‌​​​‌‌​​​​​​‌‌​​‌​​​‌‌​‌‌‌⁠</td></tr><tr><td>v1.3</td><td>6 dic 2026</td><td>Se quita el bloque "¿Qué vas a encontrar aquí?"; quedan autor, fecha y versión.</td></tr><tr class="cur"><td>v1.4 (actual)</td><td>6 dic 2026</td><td>Se agrega una introducción corta sobre qué son los evals y por qué importan.</td></tr></table></section>
 <footer>Dashboard de indicadores Evals · v1.4 · 6 de diciembre de 2026 · Autor: Juanse</footer></div>
 <a id="volver" href="#indice">↑ Índice</a>
 <script>
@@ -185,5 +184,4 @@ document.addEventListener('click',e=>{const b=e.target.closest('.chk');if(b){st[
 const rb=document.getElementById('greset');let rt;rb.onclick=()=>{if(rb.dataset.s){st={};save();render0();render1();rb.textContent='Reiniciar todo';delete rb.dataset.s;clearTimeout(rt)}else{rb.dataset.s=1;rb.textContent='¿Seguro? Toca otra vez';rt=setTimeout(()=>{rb.textContent='Reiniciar todo';delete rb.dataset.s},4000)}};
 render1();
 }
-</script><div id="marca-autor" aria-hidden="true">© Juan Secode 2027</div>
-</body></html>
+</script></body></html>
