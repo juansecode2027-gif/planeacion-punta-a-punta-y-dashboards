@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(//c/Users/juans/Proyectos/LABORATORIO - AGENTES/Repositorios NO comerciales/OFICINA AGENTICA DEVMINUS DUBAI)",
+      "Edit(//c/Users/juans/Proyectos/LABORATORIO - AGENTES/Repositorios NO comerciales/OFICINA AGENTICA DEVMINUS DUBAI/**)"
+    ]
+  }
+}
