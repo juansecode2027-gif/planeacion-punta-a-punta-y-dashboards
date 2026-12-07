@@ -11,6 +11,8 @@
     (original, sin generalizar).
   - Los archivos de `fuente/` son originales: contienen ejemplos del CRM y no
     viajan al destino. `rag` y `llmops` siguen vacíos.
+- Repo como catálogo: `README.md` (raíz), `modulos/evals/MODULO.md` y
+  `modulos/evals/CATALOGO.md` (generado con `scripts/generar_catalogo.py`).
 - **Siguiente:** dashboard de Evals (hecho / no hecho, contrato de datos,
   "Basado en: teoría v1.8") y vista; plantillas de `3-aplicacion/`; checklist;
   revisión de Juanse; congelar `entregas/evals-v1`.

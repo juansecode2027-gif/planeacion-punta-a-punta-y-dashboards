@@ -9,7 +9,9 @@
 | Nombre de cara a empresas: **módulo** | Unidad aplicable por separado |
 | Teoría y dashboard separados, en espejo (mismos ids) | El dashboard se aplica; la teoría es la guía para leerlo |
 | Estado del indicador: hecho / no hecho ahora; valor medido después | Primero buenas prácticas; los números llegan con corridas reales |
-| `scripts/`, `agentes-sdk/` y `.claude/{agents,skills,commands,rules,workflows}` vacías | Por ahora el trabajo es solo estructurar información |
+| `agentes-sdk/` y `.claude/{agents,skills,commands,rules,workflows}` vacías | Por ahora el trabajo es solo estructurar información |
+| Repo como catálogo: `README.md` + `MODULO.md` + `CATALOGO.md` por módulo | Que cualquiera que lo lea encuentre estructura, indicadores y teoría sin abrir JSON |
+| `scripts/generar_catalogo.py` genera `CATALOGO.md` desde `indicadores.json` | Determinístico (no llama a Claude); evita que el catálogo se desincronice de la teoría |
 
 ## Aplazadas
 

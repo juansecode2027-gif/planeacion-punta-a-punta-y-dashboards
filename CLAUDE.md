@@ -46,7 +46,7 @@ modulos/<m>/        Un módulo por disciplina (trabajo en curso)
 entregas/           Paquetes congelados por versión (evals-v1, …)
 ```
 
-`scripts/`, `agentes-sdk/` y las carpetas de `.claude/` existen vacías a propósito:
+`agentes-sdk/` y las carpetas de `.claude/` existen vacías a propósito; `scripts/` solo tiene `generar_catalogo.py` (determinístico, sin Claude):
 nada se automatiza sin pasar por `DECISIONES.md`.
 
 ## Memoria mínima
