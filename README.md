@@ -1,35 +1,36 @@
 # Planeación punta a punta y Dashboards
 
-Biblioteca de **módulos**, uno por disciplina de IA, aplicable a **cualquier
-proyecto o empresa**. Si alguien necesita "montar Evals", la estructura ya
-existe y solo hay que adaptarla al proyecto.
+## Objetivo principal
 
-Este repositorio **solo estructura información**. Cómo se aplica un módulo en
-un proyecto concreto se planea y ejecuta fuera de acá, desde el repo de quien
-aplica.
+**Albergar la documentación estándar para construir procesos de punta a punta**,
+de modo que sirva a **cualquier proyecto** al que se le quiera implementar uno
+de esos procesos.
 
-## Objetivo
+Cada proceso es un **módulo** (Evals, RAG, LLMOps…) y su documentación estándar
+tiene tres partes:
 
-Que **cualquier proyecto** que necesite implementar un módulo (por ejemplo,
-Evals) **solo tenga que adaptarlo**, y no diseñarlo desde cero. La estructura,
-los indicadores y la teoría ya están definidos acá; el proyecto aporta su
-contexto.
+| Parte | Qué responde | Carpeta |
+|---|---|---|
+| **Teoría** | Qué es el proceso, por qué y cómo se lee su dashboard | `1-teoria/` |
+| **Dashboard** | Qué hay que hacer y qué hay que medir, de punta a punta | `2-dashboard/` |
+| **Aplicación** | Con qué estructura se instala en el proyecto | `3-aplicacion/` |
 
-- **Adaptar** = ajustar lo que el módulo deja flexible según el perfil del
-  proyecto (qué tipos aplican, metas, rutas, prompts). Las partes fijas se
-  cumplen siempre.
-- **Construir** = llevar esa estructura adaptada al proyecto real: carpetas,
-  casos, rúbricas, reglas, umbrales y dashboard.
-- **Quién construye:** una **oficina de inteligencia artificial**, mediante una
-  **orquestación de agentes** que parte de este catálogo. La orquestación se
-  planea y ejecuta **fuera de este repositorio**, desde el repo de quien
-  aplica; acá solo queda la información que esa oficina necesita.
+El proyecto **no diseña el proceso desde cero: lo adapta**.
+
+## Cómo se usa en un proyecto
 
 ```
-Catálogo (este repo)  →  Adaptación al proyecto  →  Construcción
- estructura, indicadores,   perfil del proyecto,       oficina de IA que orquesta
- teoría, andamio vacío      decisiones del aplicador   agentes, con aprobación humana
+1. Elegir el módulo   →  2. Adaptarlo          →  3. Construirlo
+   teoría, dashboard      según el perfil          en el proyecto real,
+   y aplicación           del proyecto             con aprobación humana
 ```
+
+- **Adaptar:** ajustar lo flexible (qué tipos aplican, metas, rutas, prompts).
+  Las partes fijas se cumplen siempre.
+- **Construir:** lo hace una **oficina de inteligencia artificial** mediante una
+  **orquestación de agentes**.
+- **Dónde:** la adaptación y la orquestación se planean y ejecutan desde el repo
+  de quien aplica. **Este repositorio solo guarda el estándar.**
 
 ## Catálogo de módulos
 
@@ -48,7 +49,7 @@ Tres fases, cada una en su carpeta:
    buenas prácticas (hecho / no hecho); más adelante, indicadores con su valor
    medido contra la meta.
 3. **Aplicación** (`3-aplicacion/`): el andamio vacío que se instala en el
-   destino.
+   destino. Todavía está pendiente en todos los módulos.
 
 La teoría y el dashboard son **espejo pero documentos separados**: mismos tres
 niveles (**Tipo > Familia > Indicador**), mismos ids, misma numeración

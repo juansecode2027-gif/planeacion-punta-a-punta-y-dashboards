@@ -4,6 +4,7 @@
 
 | Decisión | Motivo |
 |---|---|
+| **Objetivo principal:** albergar la documentación estándar (teoría, dashboard, aplicación) para construir procesos de punta a punta en cualquier proyecto | Decisión de Juanse (2026-12-07); es el criterio para juzgar cualquier cambio |
 | Este repositorio solo centraliza información; no se mezcla con otros repos | La aplicación en proyectos se planea fuera de acá |
 | Módulos iniciales: **evals**, **rag**, **llmops** | Primeras disciplinas a centralizar |
 | Nombre de cara a empresas: **módulo** | Unidad aplicable por separado |

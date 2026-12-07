@@ -1,11 +1,17 @@
 # Planeación punta a punta y Dashboards — biblioteca de módulos
 
+## Objetivo principal
+
+Albergar la **documentación estándar para construir procesos de punta a punta**
+(teoría, dashboard y aplicación), que sirva a **cualquier proyecto** al que se le
+quiera implementar uno de esos procesos. El proyecto no lo diseña desde cero: lo
+adapta. Todo cambio en este repo se juzga contra este objetivo.
+
 ## Qué es
 
-Un **producto independiente**: una biblioteca de **módulos**, uno por disciplina
-(de entrada Evals, RAG y LLMOps), aplicable a **cualquier proyecto o
-empresa**. Si alguien contrata "móntame Evals", la estructura ya existe y solo
-hay que adaptarla al proyecto.
+Un **producto independiente**: una biblioteca de **módulos**, uno por proceso
+(de entrada Evals, RAG y LLMOps). Si alguien contrata "móntame Evals", la
+estructura ya existe y solo hay que adaptarla al proyecto.
 
 Acá **solo se estructura la información**. Cómo se aplica un módulo en un
 proyecto concreto lo planea y ejecuta **el aplicador, desde su propio repo**.
