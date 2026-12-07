@@ -14,8 +14,8 @@ le entrega el catálogo, la teoría y el andamio vacío.
 
 | | |
 |---|---|
-| Teoría | v1.8 — [`1-teoria/indicadores.json`](1-teoria/indicadores.json) (núcleo generalizado) |
-| Dashboard | v1.4 — original sin generalizar en [`2-dashboard/fuente/`](2-dashboard/fuente/) |
+| Teoría | v1.8 — [HTML completo](1-teoria/fuente/criterios-evaluacion-evals-v1.8.html) y [`indicadores.json`](1-teoria/indicadores.json) (núcleo generalizado) |
+| Dashboard | v1.4 — [HTML completo](2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html) (aún sin generalizar) |
 | Catálogo | [CATALOGO.md](CATALOGO.md) — 39 indicadores, generado desde la teoría |
 | Indicador principal | ★ `exactitud` (% de aciertos contra la respuesta esperada) |
 
@@ -71,7 +71,7 @@ La plantilla vacía vive en `3-aplicacion/plantillas/` (pendiente de llenar).
 
 | Carpeta | Estado |
 |---|---|
-| `1-teoria/` | Núcleo en JSON listo; original v1.8 en `fuente/` |
-| `2-dashboard/` | Original v1.4 en `fuente/`; contrato de datos y vista pendientes |
+| `1-teoria/` | HTML v1.8 en `fuente/` (parte del catálogo, con ejemplo de CRM); núcleo en JSON |
+| `2-dashboard/` | HTML v1.4 en `fuente/` (parte del catálogo); contrato de datos y vista pendientes |
 | `3-aplicacion/plantillas/` | Pendiente |
 | `orquestacion/`, `checklist/`, `ejemplos/`, `retro/` | Vacías a propósito, por llenar |

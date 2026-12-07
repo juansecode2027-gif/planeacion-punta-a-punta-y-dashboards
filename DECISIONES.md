@@ -12,6 +12,7 @@
 | `agentes-sdk/` y `.claude/{agents,skills,commands,rules,workflows}` vacías | Por ahora el trabajo es solo estructurar información |
 | Repo como catálogo: `README.md` + `MODULO.md` + `CATALOGO.md` por módulo | Que cualquiera que lo lea encuentre estructura, indicadores y teoría sin abrir JSON |
 | Objetivo del catálogo: el proyecto solo adapta; construye una oficina de IA con orquestación de agentes, desde el repo del aplicador | Deja claro para qué existe la información y dónde termina este repo |
+| Los dos HTML (teoría y dashboard) forman parte del catálogo, con su ejemplo de CRM | Decisión de Juanse: sirven de referencia completa; no se instalan en el destino |
 | `scripts/generar_catalogo.py` genera `CATALOGO.md` desde `indicadores.json` | Determinístico (no llama a Claude); evita que el catálogo se desincronice de la teoría |
 
 ## Aplazadas

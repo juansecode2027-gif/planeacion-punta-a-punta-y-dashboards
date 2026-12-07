@@ -9,8 +9,8 @@
     (generalizado: núcleo + andamio de rutas).
   - Dashboard v1.4: `modulos/evals/2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html`
     (original, sin generalizar).
-  - Los archivos de `fuente/` son originales: contienen ejemplos del CRM y no
-    viajan al destino. `rag` y `llmops` siguen vacíos.
+  - Los HTML de `fuente/` son parte del catálogo (con ejemplo de CRM, por
+    decisión de Juanse) y no se instalan en el destino. `rag` y `llmops` siguen vacíos.
 - Repo como catálogo: `README.md` (raíz), `modulos/evals/MODULO.md` y
   `modulos/evals/CATALOGO.md` (generado con `scripts/generar_catalogo.py`).
 - **Siguiente:** dashboard de Evals (hecho / no hecho, contrato de datos,

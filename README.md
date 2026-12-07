@@ -35,7 +35,7 @@ Catálogo (este repo)  →  Adaptación al proyecto  →  Construcción
 
 | Módulo | Estado | Ficha | Catálogo de indicadores |
 |---|---|---|---|
-| **Evals** | Con contenido: teoría v1.8, dashboard v1.4 (original) | [MODULO.md](modulos/evals/MODULO.md) | [CATALOGO.md](modulos/evals/CATALOGO.md) — 5 tipos, 15 familias, 39 indicadores |
+| **Evals** | Con contenido: teoría v1.8 y dashboard v1.4, ambos en HTML | [MODULO.md](modulos/evals/MODULO.md) | [CATALOGO.md](modulos/evals/CATALOGO.md) — 5 tipos, 15 familias, 39 indicadores |
 | RAG | Andamio vacío | [modulos/rag/](modulos/rag/) | — |
 | LLMOps | Andamio vacío | [modulos/llmops/](modulos/llmops/) | — |
 
@@ -69,7 +69,7 @@ en: teoría vX".
 - **Regla de ejemplos:** viven en `modulos/<m>/ejemplos/` y no viajan.
 - **Regla de entrega:** a un aplicador solo llega lo congelado en `entregas/<modulo>-vN/`; `modulos/` es trabajo en curso.
 - **Datos de clientes nunca entran acá.**
-- Los archivos de `fuente/` son los documentos originales tal como se entregaron (con ejemplos); no viajan.
+- Los archivos HTML de `fuente/` son los documentos originales completos de cada módulo y forman parte del catálogo: incluyen un ejemplo de CRM de ventas a modo ilustrativo. Son referencia y no se instalan en el destino.
 
 ## Mapa del repositorio
 
@@ -81,6 +81,14 @@ scripts/            Código determinístico (generar_catalogo.py)
 DECISIONES.md       Qué se aceptó, aplazó y rechazó, con su motivo
 NOTAS.md            Estado actual
 ```
+
+## Documentos HTML del catálogo (Evals)
+
+- Teoría: [criterios-evaluacion-evals-v1.8.html](modulos/evals/1-teoria/fuente/criterios-evaluacion-evals-v1.8.html)
+- Dashboard: [dashboard-indicadores-evals-v1.4.html](modulos/evals/2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html)
+
+GitHub muestra el código y no la página: para verlos, descarga el archivo y
+ábrelo en el navegador.
 
 ## Mantener el catálogo
 

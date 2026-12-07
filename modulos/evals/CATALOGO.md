@@ -8,6 +8,15 @@
 
 Que cualquier proyecto que requiera este módulo **solo tenga que adaptarlo**, y no diseñarlo desde cero. **Adaptar** es ajustar lo flexible según el perfil del proyecto (qué tipos aplican, metas, rutas, prompts); lo fijo se cumple siempre. **Construir** es llevar esa estructura adaptada al proyecto real. La construcción la lleva a cabo una **oficina de inteligencia artificial** mediante una **orquestación de agentes**, planeada desde el repo de quien aplica (no desde este): acá solo está la información que esa oficina necesita.
 
+## Documentos HTML del módulo
+
+Los dos documentos originales, completos y navegables. Incluyen un ejemplo de CRM de ventas (y de call center) a modo ilustrativo; GitHub no los renderiza: se abren descargando el archivo.
+
+| Documento | Archivo |
+|---|---|
+| Teoría | [criterios-evaluacion-evals-v1.8.html](1-teoria/fuente/criterios-evaluacion-evals-v1.8.html) |
+| Dashboard | [dashboard-indicadores-evals-v1.4.html](2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html) |
+
 ## Índice
 
 1. [Evals de respuesta](#tipo-1) (21 indicadores)

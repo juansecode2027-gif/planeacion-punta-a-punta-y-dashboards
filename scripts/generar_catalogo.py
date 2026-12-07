@@ -18,6 +18,15 @@ def celda(texto):
     return str(texto).replace(BARRA, ESCAPADA).replace(chr(10), " ")
 
 
+def docs_html(modulo):
+    filas = ["| Documento | Archivo |", "|---|---|"]
+    for carpeta, nombre in (("1-teoria", "Teoría"), ("2-dashboard", "Dashboard")):
+        for f in sorted((RAIZ / "modulos" / modulo / carpeta / "fuente").glob("*.html")):
+            ruta = f.relative_to(RAIZ / "modulos" / modulo).as_posix()
+            filas.append(f"| {nombre} | [{f.name}]({ruta}) |")
+    return filas
+
+
 def generar(modulo):
     ruta = RAIZ / "modulos" / modulo / "1-teoria" / "indicadores.json"
     d = json.loads(ruta.read_text(encoding="utf-8"))
@@ -45,6 +54,14 @@ def generar(modulo):
         "**orquestación de agentes**, planeada desde el repo de quien aplica "
         "(no desde este): acá solo está la información que esa oficina "
         "necesita.",
+        "",
+        "## Documentos HTML del módulo",
+        "",
+        "Los dos documentos originales, completos y navegables. Incluyen un "
+        "ejemplo de CRM de ventas (y de call center) a modo ilustrativo; "
+        "GitHub no los renderiza: se abren descargando el archivo.",
+        "",
+        *docs_html(modulo),
         "",
         "## Índice",
         "",
