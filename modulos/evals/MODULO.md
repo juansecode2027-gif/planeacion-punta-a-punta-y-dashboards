@@ -18,6 +18,7 @@ le entrega el catálogo, la teoría y el andamio vacío.
 | Dashboard | v1.4 — [HTML completo](2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html) (aún sin generalizar) |
 | Catálogo | [CATALOGO.md](CATALOGO.md) — 39 indicadores, generado desde la teoría |
 | Indicador principal | ★ `exactitud` (% de aciertos contra la respuesta esperada) |
+| Madurez y variantes | [MADUREZ.md](MADUREZ.md) (propuesta sin aprobar) |
 
 ## Estructura de la teoría: 5 tipos, 15 familias, 39 indicadores
 
