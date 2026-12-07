@@ -8,6 +8,29 @@ Este repositorio **solo estructura información**. Cómo se aplica un módulo en
 un proyecto concreto se planea y ejecuta fuera de acá, desde el repo de quien
 aplica.
 
+## Objetivo
+
+Que **cualquier proyecto** que necesite implementar un módulo (por ejemplo,
+Evals) **solo tenga que adaptarlo**, y no diseñarlo desde cero. La estructura,
+los indicadores y la teoría ya están definidos acá; el proyecto aporta su
+contexto.
+
+- **Adaptar** = ajustar lo que el módulo deja flexible según el perfil del
+  proyecto (qué tipos aplican, metas, rutas, prompts). Las partes fijas se
+  cumplen siempre.
+- **Construir** = llevar esa estructura adaptada al proyecto real: carpetas,
+  casos, rúbricas, reglas, umbrales y dashboard.
+- **Quién construye:** una **oficina de inteligencia artificial**, mediante una
+  **orquestación de agentes** que parte de este catálogo. La orquestación se
+  planea y ejecuta **fuera de este repositorio**, desde el repo de quien
+  aplica; acá solo queda la información que esa oficina necesita.
+
+```
+Catálogo (este repo)  →  Adaptación al proyecto  →  Construcción
+ estructura, indicadores,   perfil del proyecto,       oficina de IA que orquesta
+ teoría, andamio vacío      decisiones del aplicador   agentes, con aprobación humana
+```
+
 ## Catálogo de módulos
 
 | Módulo | Estado | Ficha | Catálogo de indicadores |

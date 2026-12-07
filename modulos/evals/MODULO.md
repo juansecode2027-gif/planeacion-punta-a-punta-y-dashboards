@@ -4,6 +4,14 @@ Disciplina: evaluar con datos, y no por intuición, si un modelo, un prompt o un
 agente está listo. Una eval es una prueba repetible: casos de ejemplo, lo que
 responde la IA, lo esperado y un número o veredicto.
 
+## Objetivo
+
+Que cualquier proyecto que requiera Evals **solo tenga que adaptar** esta
+estructura y no diseñarla desde cero. La construcción la lleva a cabo una
+**oficina de inteligencia artificial** mediante una **orquestación de
+agentes**, planeada desde el repo de quien aplica (no desde este). Este módulo
+le entrega el catálogo, la teoría y el andamio vacío.
+
 | | |
 |---|---|
 | Teoría | v1.8 — [`1-teoria/indicadores.json`](1-teoria/indicadores.json) (núcleo generalizado) |

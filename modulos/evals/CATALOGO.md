@@ -4,6 +4,10 @@
 
 **5 tipos · 15 familias · 39 indicadores.** Jerarquía: Tipo > Familia > Indicador. ★ = indicador principal.
 
+## Objetivo
+
+Que cualquier proyecto que requiera este módulo **solo tenga que adaptarlo**, y no diseñarlo desde cero. **Adaptar** es ajustar lo flexible según el perfil del proyecto (qué tipos aplican, metas, rutas, prompts); lo fijo se cumple siempre. **Construir** es llevar esa estructura adaptada al proyecto real. La construcción la lleva a cabo una **oficina de inteligencia artificial** mediante una **orquestación de agentes**, planeada desde el repo de quien aplica (no desde este): acá solo está la información que esa oficina necesita.
+
 ## Índice
 
 1. [Evals de respuesta](#tipo-1) (21 indicadores)
