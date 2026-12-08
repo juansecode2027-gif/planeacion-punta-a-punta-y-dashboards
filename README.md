@@ -43,7 +43,7 @@ el proyecto lo pidan.
 
 | Módulo | Estado | Ficha | Catálogo de indicadores |
 |---|---|---|---|
-| **Evals** | Con contenido: teoría v1.8 y dashboard v1.4, ambos en HTML | [MODULO.md](modulos/evals/MODULO.md) | [CATALOGO.md](modulos/evals/CATALOGO.md) — 5 tipos, 15 familias, 39 indicadores |
+| **Evals** | Con contenido: teoría v2.4 (con pipeline) y dashboard v1.6 (con tabla modelo), ambos en HTML | [MODULO.md](modulos/evals/MODULO.md) | [CATALOGO.md](modulos/evals/CATALOGO.md) — 5 tipos, 15 familias, 39 indicadores |
 | **RAG** | Con contenido: teoría v1.5 y dashboard v2.2, ambos en HTML | [MODULO.md](modulos/rag/MODULO.md) | Pendiente |
 | LLMOps | Andamio vacío | [modulos/llmops/](modulos/llmops/) | — |
 
@@ -93,8 +93,8 @@ NOTAS.md            Estado actual
 
 ## Documentos HTML del catálogo (Evals)
 
-- Teoría: [criterios-evaluacion-evals-v1.8.html](modulos/evals/1-teoria/fuente/criterios-evaluacion-evals-v1.8.html)
-- Dashboard: [dashboard-indicadores-evals-v1.4.html](modulos/evals/2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html)
+- Teoría: [criterios-evaluacion-evals-v2.4_2026-12-08.html](modulos/evals/1-teoria/fuente/criterios-evaluacion-evals-v2.4_2026-12-08.html)
+- Dashboard: [dashboard-indicadores-evals-v1.6_2026-12-08.html](modulos/evals/2-dashboard/fuente/dashboard-indicadores-evals-v1.6_2026-12-08.html)
 
 GitHub muestra el código y no la página: para verlos, descarga el archivo y
 ábrelo en el navegador.

@@ -40,6 +40,7 @@ def generar(modulo):
         f"> Generado desde `1-teoria/indicadores.json` (teoría v{d['version']}). "
         f"No se edita a mano: corre `python scripts/generar_catalogo.py {modulo}`.",
         "",
+        *([f"> {d['nota']}", ""] if d.get("nota") else []),
         f"**{len(tipos)} tipos · {n_fam} familias · {total} indicadores.** "
         "Jerarquía: Tipo > Familia > Indicador. ★ = indicador principal.",
         "",

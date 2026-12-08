@@ -14,11 +14,22 @@ le entrega el catálogo, la teoría y el andamio vacío.
 
 | | |
 |---|---|
-| Teoría | v1.8 — [HTML completo](1-teoria/fuente/criterios-evaluacion-evals-v1.8.html) y [`indicadores.json`](1-teoria/indicadores.json) (núcleo generalizado) |
-| Dashboard | v1.4 — [HTML completo](2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html) (aún sin generalizar) |
+| Teoría y pipeline | v2.4 (2026-12-08) — [HTML completo](1-teoria/fuente/criterios-evaluacion-evals-v2.4_2026-12-08.html) y [`indicadores.json`](1-teoria/indicadores.json) (núcleo generalizado, tomado de la v1.8) |
+| Dashboard y tabla | v1.6 (2026-12-08) — [HTML completo](2-dashboard/fuente/dashboard-indicadores-evals-v1.6_2026-12-08.html) (aún sin generalizar) |
 | Catálogo | [CATALOGO.md](CATALOGO.md) — 39 indicadores, generado desde la teoría |
 | Indicador principal | ★ `exactitud` (% de aciertos contra la respuesta esperada) |
 | Madurez y variantes | [MADUREZ.md](MADUREZ.md) (propuesta sin aprobar) |
+
+## Cómo se lee la documentación
+
+| Parte | Qué es | Dónde está |
+|---|---|---|
+| **1. Teoría** | Los 5 tipos, 15 familias y 39 indicadores, con las 3 formas de calificar y las 4 reglas para casos | Teoría v2.4, pestaña "Criterios de evaluación" |
+| **2. Pipeline** | Las 10 fases de punta a punta y qué indicadores se llenan solos (21), en parte (15) o no (3) | Teoría v2.4, pestaña "Pipeline de punta a punta" |
+| **3. Dashboard y tablas** | El checklist de los 39 indicadores (hecho / no hecho) y la tabla modelo de calificación | Dashboard v1.6: el checklist y, aparte, la "Tabla modelo de calificación" |
+
+Hoy el pipeline vive como pestaña dentro del HTML de teoría y la tabla modelo
+como tema dentro del HTML del dashboard.
 
 ## Estructura de la teoría: 5 tipos, 15 familias, 39 indicadores
 
@@ -72,6 +83,6 @@ La plantilla vacía vive en `3-aplicacion/plantillas/` (pendiente de llenar).
 
 | Carpeta | Estado |
 |---|---|
-| `1-teoria/` | HTML v1.8 en `fuente/` (parte del catálogo, con ejemplo de CRM); núcleo en JSON |
-| `2-dashboard/` | HTML v1.4 en `fuente/` (parte del catálogo); contrato de datos y vista pendientes |
+| `1-teoria/` | HTML v2.4 en `fuente/` (parte del catálogo, con ejemplo de CRM); núcleo en JSON, aún sin las secciones nuevas |
+| `2-dashboard/` | HTML v1.6 en `fuente/` (parte del catálogo); contrato de datos y vista pendientes |
 | `3-aplicacion/plantillas/` | Pendiente |

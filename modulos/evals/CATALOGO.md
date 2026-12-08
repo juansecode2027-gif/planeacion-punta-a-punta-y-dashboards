@@ -2,6 +2,8 @@
 
 > Generado desde `1-teoria/indicadores.json` (teoría v1.8). No se edita a mano: corre `python scripts/generar_catalogo.py evals`.
 
+> Indicadores tomados de la teoría v1.8; no cambiaron en la v2.4 vigente. Aún no incluye las secciones nuevas (formas de calificar, 4 reglas para casos, pipeline).
+
 **5 tipos · 15 familias · 39 indicadores.** Jerarquía: Tipo > Familia > Indicador. ★ = indicador principal.
 
 ## Objetivo
@@ -14,8 +16,8 @@ Los dos documentos originales, completos y navegables. Incluyen un ejemplo de CR
 
 | Documento | Archivo |
 |---|---|
-| Teoría | [criterios-evaluacion-evals-v1.8.html](1-teoria/fuente/criterios-evaluacion-evals-v1.8.html) |
-| Dashboard | [dashboard-indicadores-evals-v1.4.html](2-dashboard/fuente/dashboard-indicadores-evals-v1.4.html) |
+| Teoría | [criterios-evaluacion-evals-v2.4_2026-12-08.html](1-teoria/fuente/criterios-evaluacion-evals-v2.4_2026-12-08.html) |
+| Dashboard | [dashboard-indicadores-evals-v1.6_2026-12-08.html](2-dashboard/fuente/dashboard-indicadores-evals-v1.6_2026-12-08.html) |
 
 ## Índice
 

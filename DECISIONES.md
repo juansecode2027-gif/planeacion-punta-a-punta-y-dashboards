@@ -18,6 +18,7 @@
 | Marca de autoría INVISIBLE "Juan Secode 2027" en los HTML, aplicada con `scripts/marcar_autoria.py` (caracteres de ancho cero + meta author + comentario) | Decisión de Juanse: autoría sin marca visible. Determinístico, idempotente; verificable con `--verificar`. Todo HTML nuevo en `fuente/` se marca con el mismo script |
 | Cada módulo tiene solo sus tres fases; fuera `orquestacion/`, `ejemplos/`, `checklist/`, `retro/` | Estaban vacías y metían ruido al catálogo; la orquestación se planea desde el aplicador |
 | RAG: cada fila del dashboard se marca **práctica** o **indicador** y la teoría usa los mismos códigos (teoría v1.5, dashboard v2.2) | Decisión de Juanse; el dashboard mezclaba cosas que se hacen con resultados que se miden |
+| Evals: teoría v2.4 y dashboard v1.6 reemplazan a v1.8 y v1.4. La documentación se lee en tres partes: 1 teoría, 2 pipeline, 3 dashboard y tablas | Decisión de Juanse (2026-12-08); las versiones anteriores quedan en el historial de git |
 | `scripts/generar_catalogo.py` genera `CATALOGO.md` desde `indicadores.json` | Determinístico (no llama a Claude); evita que el catálogo se desincronice de la teoría |
 
 ## Aplazadas
